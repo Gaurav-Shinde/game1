@@ -116,12 +116,11 @@ pg.mouse.set_visible(False)
 #background
 background = pg.Surface(screen.get_size())
 background = background.convert()
-background.fill((170,238,187))
-
+background.fill((255,165,0))
 #text render
 if pg.font:
     font = pg.font.Font(None, 64)
-    text = font.render("Pummel The Chimp, And Win $$$", True, (10, 10, 10))
+    text = font.render("Catch me if you can Human!", True, (10, 10, 10))
     textpos = text.get_rect(centerx=background.get_width() / 2, y=10)
     background.blit(text, textpos)
 
